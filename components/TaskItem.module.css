@@ -1,0 +1,72 @@
+.taskItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  background-color: #d3dad9;
+  position: relative;
+}
+.taskInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.taskHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.taskName {
+  font-weight: bold;
+  font-size: 24px;
+}
+.completed {
+  color: green;
+  font-size: 16px;
+  display: flex;
+  align-items: flex-end;
+  font-style: italic;
+}
+.incompleted {
+  color: red;
+  font-style: italic;
+  font-size: 16px;
+  display: flex;
+  align-items: flex-end;
+}
+.icon {
+  width: 20px;
+  height: 20px;
+}
+.date {
+  font-size: 14px;
+  color: #555;
+  font-style: italic;
+}
+.taskActions {
+  display: flex;
+  gap: 10px;
+}
+.button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: #37353e;
+  color: #d3dad9;
+}
+.deleteButton {
+  background-color: #ff4d4d;
+  border: 2px solid #ff1a1a;
+  color: white;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}

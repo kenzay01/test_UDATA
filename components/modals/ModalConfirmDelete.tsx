@@ -1,3 +1,4 @@
+import styles from "./ModalConfirmDelete.module.css";
 export default function ModalConfirmDelete({
   onDelete,
   onClose,
@@ -10,10 +11,18 @@ export default function ModalConfirmDelete({
   };
 
   return (
-    <div>
-      <p>Are you sure you want to delete this task?</p>
-      <button onClick={handleDelete}>Yes</button>
-      <button onClick={onClose}>No</button>
+    <div className={styles.modal}>
+      <p className={styles.message}>
+        Are you sure you want to delete this task?
+      </p>
+      <div className={styles.buttons}>
+        <button onClick={handleDelete} className={styles.confirm}>
+          Yes
+        </button>
+        <button onClick={onClose} className={styles.cancel}>
+          No
+        </button>
+      </div>
     </div>
   );
 }
