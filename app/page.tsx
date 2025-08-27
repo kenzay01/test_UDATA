@@ -40,7 +40,7 @@ export default function Home() {
   };
 
   const sortedTasks = useMemo(() => {
-    filteredTasks.sort((a: Task, b: Task) => {
+    return filteredTasks.sort((a: Task, b: Task) => {
       const aTime = a.createdAt ? new Date(a.createdAt).getTime() : 0;
       const bTime = b.createdAt ? new Date(b.createdAt).getTime() : 0;
 
